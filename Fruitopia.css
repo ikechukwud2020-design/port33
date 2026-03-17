@@ -1,0 +1,61 @@
+.container{
+    width: 80%;
+    height: 100vh;
+    /* background-color: brown; */
+    /* border: 1px solid brown; */
+    margin: auto;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav a{
+    margin: 30px;
+    color: black;
+    text-decoration: none;
+}
+.nav a:hover{
+    color: cornflowerblue;
+    text-decoration: underline;
+}
+.icons a{
+    margin: 20px;
+}
+.icons img{
+    width: 30px;
+}
+.center{
+    height: 500px;
+    /* background-color: crimson; */
+    margin-top: 50px;
+    display: flex;
+    /* justify-content: space-around; */
+}
+.left{
+    /* background-color: darkgreen; */
+    width: 50%;
+}
+.right{
+    /* background-color: darkorange; */
+    width: 50%;
+}
+span{
+    color: deeppink;
+}
+.click button{
+   padding: 10px 20px;
+   background-color: deeppink;
+   color: ghostwhite;
+   border-radius: 20px;
+   border: 1px solid black;
+
+}
+.click .watch{
+    background: transparent;
+    color: black;
+    margin-left: 20px;
+}
+.right img{
+    width: 100%;
+}
